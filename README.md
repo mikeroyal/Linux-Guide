@@ -1085,6 +1085,8 @@ TLPUI
 
 [Back to Top](#table-of-contents)
 
+* [ControllerTest](https://controllertest.com/tools/) is a free browser tool to verify a Linux-recognized controller's buttons, sticks, triggers, vibration, stick drift, circularity, deadzones, and mapping. No download or sign-up; readings stay on device. Disclosure: I run ControllerTest.com.
+
 [Steam Contoller](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=steam+controller&_sacat=0)
 
  * **Note:** Steam Controllers were discontinued on November 26, 2019, though, you can still buy them on ebay.

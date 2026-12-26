@@ -1157,8 +1157,6 @@ TLPUI
  <img src="https://user-images.githubusercontent.com/45159366/218290132-7a548dea-8c9b-4c96-8efb-24b9d8c7f74c.png">
 </p>
   
-- [ControllerTest](https://controllertest.com/tools/) is a free browser tool to verify a Linux-recognized controller's buttons, sticks, triggers, vibration, stick drift, circularity, deadzones, and mapping. No download or sign-up; readings stay on device. Disclosure: I run ControllerTest.com.
-
 ## Steam
 [Back to the Top](#table-of-contents)
 
